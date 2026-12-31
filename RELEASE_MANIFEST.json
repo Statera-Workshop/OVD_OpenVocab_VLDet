@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "ov_vldet_model.pth",
+      "run": "ov_vldet",
+      "sha256": "707da6aacc9b91e60a6f1d65fb3f05cff00dbb5b39d11c2940d9e5c99bd47797",
+      "mb": 19.3
+    }
+  ]
+}
