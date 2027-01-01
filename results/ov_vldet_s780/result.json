@@ -1,0 +1,34 @@
+{
+  "model": "ov_vldet_s780",
+  "group": "OVD",
+  "stage": "S-train",
+  "metric": "AP50_novel",
+  "value": 0.9809423867309519,
+  "baseline": 0.008327913676261149,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2083
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-01 16:05:13",
+  "extra": {
+    "params": 4821286,
+    "light_reimplementation": true,
+    "data": "synthetic",
+    "seed": 780,
+    "bs": 32,
+    "images": 4000,
+    "ap50_base": 0.9801104387723245,
+    "simple_reference": 0.008327913676261149,
+    "steps_total": 16283,
+    "train_min": 9.0,
+    "peak_vram_gb": 1.83,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.4022839542487476,
+  "last10_loss": 0.011082664730212667,
+  "steps": 16283,
+  "gpu_h": 0.151,
+  "end": "2027-01-01 16:14:17"
+}
